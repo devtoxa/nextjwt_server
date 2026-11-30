@@ -1,0 +1,18 @@
+spring:
+  application:
+    name: nextjwt_server
+  datasource:
+    url: jdbc:mysql://localhost:3306/reactdb?useSSL=false&serverTimezone=Asia/Seoul&characterEncoding=UTF-8
+    username : root
+    password : root
+    driver-class-name : com.mysql.cj.jdbc.Driver
+  jpa :
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+jwt :
+  # HS256 알고리즘을 위해 최소 32바이트(256비트) 이상의 문자열 필수
+  secret : secretjwt!!secretjwt!!secretjwt!!secretjwt!!
+  expiration   : 1800000 # 30분 (밀리초)
+
+
